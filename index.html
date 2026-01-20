@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <title>Lista de compras</title>
+</head>
+
+<body>
+  <header>
+    <img src="favicon/logo.svg" alt="Logo QuickList">
+  </header>
+
+  <main>
+    <div class="back-button">
+      <span>&larr; Voltar</span>
+    </div>
+    <h1>Compras da Semana</h1>
+
+    <div class="lista-compras">
+      <form>
+        <input id="inputItem" type="text" placeholder="Adicione um novo item" />
+        <button type="submit">Adicionar Item</button>
+      </form>
+
+      <ul class="itens-lista">
+        <li>
+          <div class="item">
+            <input type="checkbox" />
+            <span>Pão de forma</span>
+          </div>
+          <img src="icons/garbage.svg" alt="Remover item" />
+        </li>
+        <li>
+          <div class="item">
+            <input type="checkbox" />
+            <span>Café preto</span>
+          </div>
+          <img src="icons/garbage.svg" alt="Remover item" />
+        </li>
+        <li>
+          <div class="item">
+            <input type="checkbox" />
+            <span>Suco de Laranja</span>
+          </div>
+          <img src="icons/garbage.svg" alt="Remover item" />
+        </li>
+        <li>
+          <div class="item">
+            <input type="checkbox" />
+            <span>Bolacha</span>
+          </div>
+          <img src="icons/garbage.svg" alt="Remover item" />
+        </li>
+      </ul>
+
+    </div>
+  </main>
+
+  <footer>
+    <div id="notificacao" class="notificacao-hidden">
+      <div class="notificacao-label">
+        <img src="icons/warning-circle-filled.svg" alt="Alerta">
+        <span>O item foi removido da lista</span>
+      </div>
+      <img class="close-notificacao" src="icons/close.svg" alt="Fechar alerta" />
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
